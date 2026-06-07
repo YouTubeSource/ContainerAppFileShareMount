@@ -1,0 +1,6 @@
+@ContainerAppSharedStorageDemo.ReaderApi_HostAddress = http://localhost:5212
+
+GET {{ContainerAppSharedStorageDemo.ReaderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
